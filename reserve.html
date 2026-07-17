@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Plov house - Reserve a Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Plov house</h1>
+    <nav>
+      <a href="index.html">Menu</a>
+      <a href="drinks.html">Drinks</a>
+      <a href="reserve.html">Reserve a Table</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Reserve a Table</h2>
+
+    <form class="reserve-form reveal" action="mailto:reservations@plovhouse.example" method="post" enctype="text/plain">
+      <label for="name">Name
+        <input type="text" id="name" name="Name" required>
+      </label>
+
+      <label for="email">Email
+        <input type="email" id="email" name="Email" required>
+      </label>
+
+      <label for="phone">Phone
+        <input type="tel" id="phone" name="Phone">
+      </label>
+
+      <label for="date">Date
+        <input type="date" id="date" name="Date" required>
+      </label>
+
+      <label for="time">Time
+        <input type="time" id="time" name="Time" required>
+      </label>
+
+      <label for="guests">Guests
+        <input type="number" id="guests" name="Guests" min="1" max="12" value="2" required>
+      </label>
+
+      <label for="notes">Special requests
+        <textarea id="notes" name="Special requests" rows="4"></textarea>
+      </label>
+
+      <button type="submit">Send Reservation Request</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Plov house</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+
+</html>
